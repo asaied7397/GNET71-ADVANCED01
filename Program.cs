@@ -54,5 +54,43 @@ class Program
         //     second = temp;
         // }
         #endregion
+
+        #region Question05
+        // static T FindMax<T>(T[] values)
+        // where T : IComparable<T>
+        // {
+        // if (values.Length == 0)
+        // {
+        //     throw new ArgumentException(
+        //         "Array cannot be empty."
+        //     );
+        // }
+        // T max = values[0];
+        // for (int i = 1; i < values.Length; i++)
+        // {
+        //     if (
+        //         values[i].CompareTo(max) > 0
+        //     )
+        //     {
+        //         max = values[i];
+        //     }
+        // }
+        //             return max;
+        //         }
+
+        // int[] numbers =
+        // {
+        //     10,
+        //     50,
+        //     30,
+        //     90,
+        //     20
+        // };
+
+        // Console.WriteLine(FindMax(numbers));
+        #endregion
+
+
+
     }
 }

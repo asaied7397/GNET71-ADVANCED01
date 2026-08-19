@@ -223,5 +223,11 @@ class Program
         // The in keyword is used for contravariance and means that T is used as an input type.
         #endregion
 
+        #region Question17
+        // Covariance uses the out keyword and allows conversion from a more derived generic type to a more general generic type.
+        // Contravariance uses the in keyword and allows conversion from a more general generic type to a more derived generic type.
+        // Covariance is mainly used for output values, while contravariance is mainly used for input values.
+        #endregion
+
     }
 }

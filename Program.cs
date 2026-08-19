@@ -213,5 +213,10 @@ class Program
         // }
         #endregion
 
+        #region Question15
+        // Covariance allows a generic type using a more derived type to be assigned to the same generic type using a more general type.
+        // The out keyword is used for covariance and means that T is used as an output type.
+        #endregion
+
     }
 }

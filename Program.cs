@@ -24,5 +24,24 @@ class Program
         //     }
         // }
         #endregion
+
+        #region Question03
+        // Multiple type parameters allow a generic type to work with more than one data type at the same time.
+        // class Pair<TKey, TValue>
+        // {
+        //     public TKey Key { get; set; }
+        //     public TValue Value { get; set; }
+        //     public Pair(
+        //         TKey key,
+        //         TValue value
+        //     )
+        //     {
+        //         Key = key;
+        //         Value = value;
+        //     }
+        // }
+        #endregion
+
+
     }
 }

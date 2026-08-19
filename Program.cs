@@ -9,5 +9,20 @@ class Program
         // Generics are used to improve code reusability, provide type safety, reduce casting, and allow the same code to work 
         // with different types.
         #endregion
+
+        #region Question02
+        // class Container<T>
+        // {
+        //     private T item;
+        //     public void Add(T value)
+        //     {
+        //         item = value;
+        //     }
+        //     public T Get()
+        //     {
+        //         return item;
+        //     }
+        // }
+        #endregion
     }
 }

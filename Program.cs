@@ -42,6 +42,17 @@ class Program
         // }
         #endregion
 
-
+        #region Question04
+        // A generic method is a method that declares one or more type parameters and can work with different data types.
+        // static void Swap<T>(
+        //     ref T first,
+        //     ref T second
+        // )
+        // {
+        //     T temp = first;
+        //     first = second;
+        //     second = temp;
+        // }
+        #endregion
     }
 }

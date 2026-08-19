@@ -114,6 +114,10 @@ class Program
         // }
         #endregion
 
+        #region Question08
+        // The class constraint requires the generic type T to be a reference type.
+        #endregion
+
 
     }
 }

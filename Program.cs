@@ -155,6 +155,27 @@ class Program
         // }
         #endregion
 
+        #region Question11
+        // A base class constraint requires T to be a specific class or a class derived from it.
+        // class Animal
+        // {
+        //     public string Name { get; set; }
+        // }
+
+        // class Dog : Animal
+        // {
+        // }
+        // class AnimalManager<T>
+        // where T : Animal
+        // {
+        //     public void PrintName(T animal)
+        //     {
+        //         Console.WriteLine(
+        //             animal.Name
+        //         );
+        //     }
+        // }
+        #endregion
 
     }
 }

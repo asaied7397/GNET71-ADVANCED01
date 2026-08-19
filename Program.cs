@@ -187,5 +187,31 @@ class Program
         // The default keyword returns the default value for a type. For example, int returns 0, bool returns false, and reference types return null.
         #endregion
 
+        #region Question14
+        // class SafeList<T>
+        // {
+        //     private List<T> items =
+        //         new List<T>();
+
+        //     public void Add(T item)
+        //     {
+        //         items.Add(item);
+        //     }
+
+        //     public T? Get(int index)
+        //     {
+        //         if (
+        //             index >= 0 &&
+        //             index < items.Count
+        //         )
+        //         {
+        //             return items[index];
+        //         }
+
+        //         return default;
+        //     }
+        // }
+        #endregion
+
     }
 }

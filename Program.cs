@@ -90,6 +90,16 @@ class Program
         // Console.WriteLine(FindMax(numbers));
         #endregion
 
+        #region Question06
+        // A generic interface is an interface that uses a type parameter so the same contract can work with different data types.
+        // interface IRepository<T>
+        // {
+        // void Add(T item);
+        // T GetById(int id);
+        // void Remove(T item);
+        // IEnumerable<T> GetAll();
+        // }
+        #endregion
 
 
     }

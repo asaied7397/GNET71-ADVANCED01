@@ -101,6 +101,19 @@ class Program
         // }
         #endregion
 
+        #region Question07
+        // The struct constraint requires the generic type T to be a non-nullable value type.
+        // class ValueContainer<T>
+        // where T : struct
+        // {
+        // public T Value { get; set; }
+        // public ValueContainer(T value)
+        // {
+        //     Value = value;
+        // }
+        // }
+        #endregion
+
 
     }
 }

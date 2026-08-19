@@ -183,5 +183,9 @@ class Program
         // where T: class, IPrintable, new ()
         #endregion
 
+        #region Question13
+        // The default keyword returns the default value for a type. For example, int returns 0, bool returns false, and reference types return null.
+        #endregion
+
     }
 }

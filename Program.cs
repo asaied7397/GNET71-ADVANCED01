@@ -139,7 +139,21 @@ class Program
         // }
         #endregion
 
+        #region Question10
+        // interface IPrintable
+        // {
+        //     void Print();
+        // }
 
+        // class Printer<T>
+        // where T : IPrintable
+        // {
+        //     public void PrintItem(T item)
+        //     {
+        //         item.Print();
+        //     }
+        // }
+        #endregion
 
 
     }

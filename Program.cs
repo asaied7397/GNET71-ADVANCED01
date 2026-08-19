@@ -177,5 +177,11 @@ class Program
         // }
         #endregion
 
+        #region Question12
+        // Multiple constraints are applied by separating them with commas after the where keyword.
+        // Example:
+        // where T: class, IPrintable, new ()
+        #endregion
+
     }
 }

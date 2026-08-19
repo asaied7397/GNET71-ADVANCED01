@@ -116,7 +116,30 @@ class Program
 
         #region Question08
         // The class constraint requires the generic type T to be a reference type.
+        // class ReferenceContainer<T>
+        // where T : class
+        // {
+        //     public T Value { get; set; }
+
+        //     public ReferenceContainer(T value)
+        //     {
+        //         Value = value;
+        //     }
+        // }
         #endregion
+
+        #region Question09
+        // class Factory<T>
+        // where T : new()
+        // {
+        //     public T Create()
+        //     {
+        //         return new T();
+        //     }
+        // }
+        #endregion
+
+
 
 
     }

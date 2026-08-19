@@ -234,5 +234,106 @@ class Program
         // For example, Counter< int > and Counter<string> each have their own independent static fields.
         #endregion
 
+        #region Question19
+        // A class can inherit from a generic class by either keeping the type parameter or specifying a concrete type.
+        // Example:
+        // class AdvancedRepository<T> : Repository<T>
+        // or:
+        // class StringRepository : Repository<string>
+        #endregion
+
+        #region Question20
+        Cache<string, string> cache = new Cache<string, string>();
+        cache.Add(
+            "user",
+            "Ahmed",
+            TimeSpan.FromSeconds(3)
+        );
+        Console.WriteLine($"Value: {cache.Get("user")}");
+        Console.WriteLine($"Exists: {cache.Contains("user")}");
+        Console.WriteLine("Waiting for expiration...");
+        Thread.Sleep(4000);
+        Console.WriteLine($"Exists after expiration: " + $"{cache.Contains("user")}");
+        #endregion
+
+    }
+
+    class CacheItem<TValue>
+    {
+        public TValue Value { get; set; }
+        public DateTime ExpirationTime
+        {
+            get;
+            set;
+        }
+
+        public CacheItem(
+            TValue value,
+            DateTime expirationTime
+        )
+        {
+            Value = value;
+            ExpirationTime =
+                expirationTime;
+        }
+
+        public bool IsExpired
+        {
+            get
+            {
+                return DateTime.Now > ExpirationTime;
+            }
+        }
+    }
+
+    class Cache<TKey, TValue>
+    where TKey : notnull
+    {
+        private Dictionary<TKey, CacheItem<TValue>> items = new Dictionary<TKey, CacheItem<TValue>>();
+        public void Add(
+            TKey key,
+            TValue value,
+            TimeSpan expiration
+        )
+        {
+            DateTime expirationTime = DateTime.Now.Add(expiration);
+            CacheItem<TValue> item = new CacheItem<TValue>(value, expirationTime);
+            items[key] = item;
+        }
+
+        public TValue? Get(TKey key)
+        {
+            if (!items.TryGetValue(key, out CacheItem<TValue>? item))
+            {
+                return default;
+            }
+            if (item.IsExpired)
+            {
+                items.Remove(key);
+                return default;
+            }
+            return item.Value;
+        }
+
+        public bool Contains(TKey key)
+        {
+            if (!items.TryGetValue(key, out CacheItem<TValue>? item))
+            {
+                return false;
+            }
+            if (item.IsExpired)
+            {
+                items.Remove(key);
+                return false;
+            }
+            return true;
+        }
+
+        public bool Remove(TKey key)
+        {
+            return items.Remove(key);
+        }
     }
 }
+
+

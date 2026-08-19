@@ -229,5 +229,10 @@ class Program
         // Covariance is mainly used for output values, while contravariance is mainly used for input values.
         #endregion
 
+        #region Question18
+        // Static members in generic types are separate for each closed generic type.
+        // For example, Counter< int > and Counter<string> each have their own independent static fields.
+        #endregion
+
     }
 }

@@ -218,5 +218,10 @@ class Program
         // The out keyword is used for covariance and means that T is used as an output type.
         #endregion
 
+        #region Question16
+        // Contravariance allows a generic type using a more general type to be assigned to the same generic type using a more derived type.
+        // The in keyword is used for contravariance and means that T is used as an input type.
+        #endregion
+
     }
 }
